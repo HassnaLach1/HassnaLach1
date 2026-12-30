@@ -22,11 +22,11 @@ My first-year Python project (CSC 1401, Al Akhawayn University): an art gallery 
 
 ## Personal projects in development
 
-### [Deutsch Stadt](https://github.com/HassnaLach1/German-Stadt-)
+### Deutsch Stadt
 
 My German exam preparation app, from A1 to B1. It has the Goethe A1 word list, grammar, the four skills and mock exams, inside a 3D city with a story. A small AI model runs locally on my laptop through Ollama, so the people in the city can talk with me and give hints, without sending anything online.
 
-**Built with:** React, TypeScript, Three.js, Node.js, Ollama.
+**Built with:** React, TypeScript, Three.js, Node.js, Ollama. The code is private for now.
 
 ### Azulya
 
