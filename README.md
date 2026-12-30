@@ -1,38 +1,53 @@
 # Hassna Ait Lachgar
 
-**Computer Science student | Mathematics, programming, and practical problem-solving**
+**Future bachelor student · building apps with AI tools · interested in digital health and learning tools**
 
-I completed my first year of Computer Science at Al Akhawayn University, where my courses were taught in English. I enjoy understanding the logic behind a problem and turning it into a useful application. My first school programming project was a first-aid application built with Scratch.
+I studied Computer Science for one year at Al Akhawayn University in Morocco, where my courses were taught in English. I'm now on a gap year before starting a new bachelor in Europe in September 2027. In the meantime I build apps that solve problems I have myself, with AI coding tools, and I make sure I understand how each part works.
 
-This profile documents my progress through coursework and personal projects. I am building my foundations in Python, software organization, and application development, with a growing interest in AI and digital health.
+My first school programming project was a first-aid app made with Scratch. I still like the same thing: understanding the logic behind a problem and turning it into something useful.
 
-## Featured public project
+## Projects
+
+### [Medical Folio](https://github.com/HassnaLach1/folio-health)
+
+An app to keep medical reports and lab results in one place, read them, and compare them over time. It does not diagnose or recommend treatment. I'm testing it with myself and people close to me.
+
+**Built with:** TypeScript, Expo / React Native, Supabase (PostgreSQL), an OCR worker in Docker. **Status:** in development, not launched.
 
 ### [ASCII Gallery Hub](https://github.com/HassnaLach1/ascii-gallery-hub)
 
-A Python terminal application developed for CSC 1401 at Al Akhawayn University. It simulates an art gallery with themed ASCII exhibitions, ticket purchases, and file-based collections.
+My first-year Python project (CSC 1401, Al Akhawayn University): an art gallery in the terminal with three ASCII exhibitions, simulated tickets and file-based collections.
 
-**Focus:** functions and modules, control flow, file handling, and user interaction. The README explains how to run it and distinguishes the coursework prototype from a production application.
+**Focus:** functions and modules, control flow, files, user interaction.
 
-## Personal project in development
+## Personal projects in development
 
-### Medical Folio / Folio Health
+### [Deutsch Stadt](https://github.com/HassnaLach1/German-Stadt-)
 
-A medical-document organization project designed to make reports easier to find and compare over time. I defined the project around a practical need and am developing it with AI-assisted coding tools. Core features are available in my local version; payment integration and mobile-store publication remain in progress. The source repository is currently private.
+My German exam preparation app, from A1 to B1. It has the Goethe A1 word list, grammar, the four skills and mock exams, inside a 3D city with a story. A small AI model runs locally on my laptop through Ollama, so the people in the city can talk with me and give hints, without sending anything online.
 
-## What I am learning
+**Built with:** React, TypeScript, Three.js, Node.js, Ollama.
 
-- Writing clearer Python programs and separating responsibilities into modules.
-- Validating inputs, handling files, and understanding application state.
-- Using Git and GitHub to document and organize projects.
-- Understanding how an application, database, and OCR worker work together.
+### Azulya
+
+My startup idea: a second-hand clothes marketplace for Casablanca. Sellers take live photos in the app, the team collects and washes each item, and the buyer checks it at the door before paying. The code is private for now.
+
+**Built with:** Expo / React Native (phone and web), Supabase. **Status:** working demo, not launched.
+
+## What I'm learning
+
+- How an app, a database and a background worker fit together.
+- Running AI models locally and testing them on real tasks.
+- Writing clear code and tests, and using Git and GitHub to keep my work organized.
+
+## Languages
+
+Arabic, French, English, and German (learning).
 
 ## Présentation en français
 
-Étudiante en informatique, j’aime les mathématiques et la résolution de problèmes. Après une première année à Al Akhawayn, je continue à apprendre à travers des projets universitaires et personnels. Mon objectif est de construire des bases solides et de développer des outils utiles, tout en décrivant honnêtement leur état d’avancement.
+Ancienne étudiante en informatique à Al Akhawayn University, je prépare une nouvelle licence en Europe pour septembre 2027. En attendant, je construis des applications avec des outils d'IA, pour des problèmes que je vis moi-même : mes documents médicaux, mon apprentissage de l'allemand, et un projet de vêtements de seconde main au Maroc.
 
 ## Contact
 
-[lachgarhassnaa01@gmail.com](mailto:lachgarhassnaa01@gmail.com)
-
-I welcome constructive feedback on my code and documentation.
+[hassnaaitlachgar8@gmail.com](mailto:hassnaaitlachgar8@gmail.com)
